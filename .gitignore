@@ -1,0 +1,5 @@
+*.lic
+logs/
+samples/
+build/
+__pycache__/

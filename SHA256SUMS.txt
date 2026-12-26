@@ -1,0 +1,2 @@
+﻿88ac934d44071de9f16a8979cbbab5fb9f7160eab721cb5ff242bfaba45d230b  ZentyTelcoPQC.exe
+a5cb6eadc100d684ad85b30b93c617a4c53d56fd5025e5fe80e0397bf70cdc17  releases/ZentyTelcoPQC-v0.1.0-alpha.1-windows-x64.zip
